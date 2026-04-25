@@ -1,0 +1,3 @@
+.gitignor.pio/
+.vscode/
+secrets.h
